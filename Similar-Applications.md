@@ -1,36 +1,43 @@
-# Contents
+```
+This is a file containing research on similar applications with the one being build within this repository.
+```
 
-Contents    1
-Apps    2
-Facebook Local    2
-Eventbrite app    4
-DICE: Tickets for Live Music, Clubs & Events    7
-All Events in City    8
-Nearify - Discover Events    10
-Meetup: Find events near you    11
-Web    12
-Eventbrite    12
-Awwwards    14
-Wix - Events    14
-Evvnt    14
-Amsterdam Dance Event    17
-The Events Calendar    18
-Google Maps    18
-Apps which interfaces are interesting    19
-Spotify    19
-Manga Rock    20
+## Table of Contents  
+  
+* [General](#general)
+* [Apps](#apps)
+    * [Facebook Local](#fblocal)
+    * [Eventbrite app](#eventbriteapp)
+    * [DICE: Tickets for Live Music, Clubs & Events](#dice)
+    * [All Events in City](#aeic)
+    * [Nearify - Discover Events](#nearify)
+    * [Meetup: Find events near you](#meetup)
+* [Web](#web)
+    * [Eventbrite](#eventbride)
+    * [Awwwards](#awwwards)
+    * [Wix - Events](#wix)
+    * [Evvnt](#evvnt)
+    * [Amsterdam Dance Event](#ade)
+    * [The Events Calendar](#tec)
+    * [Google Maps](#googlemaps)
 
-## &#x1F536; General
 
-General Ideas
+<a name="general"/>
+
+<h1 align="center"> General</h1>
+
+### General Ideas
 * Philanthropic Events as a theme
 
-General Cons:
+### General Cons:
 * There isn’t anywhere the option to say “I’m not interested in this event” and remove it from your feed
 
+<a name="apps"/>
+<h1 align="center"> Apps </h1>
 
-# Apps
-## &#x1F536; Facebook Local
+<a name="fblocal"/>
+
+## &#x1F536; [Facebook Local](https://play.google.com/store/apps/details?id=com.pcsalt.local&hl=en_US)
 
 ### Pros:
 * Map to scroll around and see events
@@ -58,8 +65,9 @@ General Cons:
 | --- | --- | --- |
 | ![Screenshot_20191103-124702](https://user-images.githubusercontent.com/48293545/69057736-f68bb580-0a1a-11ea-86c1-af9346c8dcba.png) | ![Screenshot_20191103-124746](https://user-images.githubusercontent.com/48293545/69057535-bb898200-0a1a-11ea-839f-071f45201302.png) | ![Screenshot_20191103-131225](https://user-images.githubusercontent.com/48293545/69057980-6ac65900-0a1b-11ea-90fc-f69a9edee8a9.png) |
 
+<a name="eventbriteapp"/>
 
-## &#x1F536; Eventbrite app
+## &#x1F536; [Eventbrite app](https://play.google.com/store/apps/details?id=com.eventbrite.attendee&hl=en_US)
 
 ### Pros
 * Starts up with a motivational quote “Get Up, Get Started+++”
@@ -83,7 +91,9 @@ General Cons:
 | --- | --- | --- |
 | ![Screenshot_20191103-132904](https://user-images.githubusercontent.com/48293545/69058528-7fefb780-0a1c-11ea-950d-c2b346183641.png) | ![Screenshot_20191103-140134](https://user-images.githubusercontent.com/48293545/69058541-84b46b80-0a1c-11ea-9521-35093a9e5394.png) | ![Screenshot_20191103-000617](https://user-images.githubusercontent.com/48293545/69058508-77977c80-0a1c-11ea-97b6-fd35d5f66040.png) |
 
-## &#x1F536; DICE: Tickets for Live Music, Clubs & Events
+<a name="dice"/>
+
+## &#x1F536; [DICE: Tickets for Live Music, Clubs & Events](https://play.google.com/store/apps/details?id=fm.dice&hl=en_US)
 
 ### Pros
 * “GET STARTED”, first page, starts with a video in the background
@@ -108,7 +118,9 @@ General Cons:
 | ![Screenshot_15](https://user-images.githubusercontent.com/48293545/69059143-a2ce9b80-0a1d-11ea-9eb6-fd0824d17738.png) | ![Screenshot_20191103-204002](https://user-images.githubusercontent.com/48293545/69059144-a3673200-0a1d-11ea-8ccc-95aeaabfbac5.png) | ![Screenshot_20191103-205506](https://user-images.githubusercontent.com/48293545/69059145-a3673200-0a1d-11ea-8e8d-58bf124f3726.png) |
 | ![Screenshot_20191103-205655](https://user-images.githubusercontent.com/48293545/69059165-af52f400-0a1d-11ea-9c79-02ba285d9e75.png) | ![Screenshot_20191103-204641](https://user-images.githubusercontent.com/48293545/69059193-b8dc5c00-0a1d-11ea-80ec-bd8e509cf529.png) | ![Screenshot_20191103-204332](https://user-images.githubusercontent.com/48293545/69059301-e923fa80-0a1d-11ea-8902-d7d64aaed36e.png) |
 
-## &#x1F536; All Events in City
+<a name="aeic"/>
+
+## &#x1F536; [All Events in City](https://play.google.com/store/apps/details?id=com.amitech.allevents&hl=en_US)
 
 ### Pros 
 * “You both are going to” easily accessed button from your friend list
@@ -134,7 +146,9 @@ General Cons:
 | --- | --- | --- |
 | ![Screenshot_20191103-002031 - Copy](https://user-images.githubusercontent.com/48293545/69062783-17a4d400-0a24-11ea-846d-a1ea5a226949.png) | ![Screenshot_20191103-002031 - Copy_LI](https://user-images.githubusercontent.com/48293545/69062784-183d6a80-0a24-11ea-8336-40647c6344aa.jpg) | ![Screenshot_20191103-002031 - Copy_LI](https://user-images.githubusercontent.com/48293545/69062784-183d6a80-0a24-11ea-8336-40647c6344aa.jpg) |
 
-## &#x1F536; Nearify - Discover Events
+<a name="nearify"/>
+
+## &#x1F536; [Nearify - Discover Events](https://play.google.com/store/apps/details?id=com.nearify.android&hl=en_US)
 
 ### Pros 
 * Can log in with Google, FB, mail, or not log in at all
@@ -147,14 +161,16 @@ General Cons:
 | --- | --- | --- |
 | ![nearify](https://user-images.githubusercontent.com/48293545/69063165-b2051780-0a24-11ea-8920-10bbdd755e2b.png) | ![Screenshot_20191103-002031 - Copy_LI](https://user-images.githubusercontent.com/48293545/69062784-183d6a80-0a24-11ea-8336-40647c6344aa.jpg) | ![Screenshot_20191103-002031 - Copy_LI](https://user-images.githubusercontent.com/48293545/69062784-183d6a80-0a24-11ea-8336-40647c6344aa.jpg) |
 
-### &#x1F536; Meetup: Find events near you
+<a name="meetup"/>
 
-## Pros
+## &#x1F536; [Meetup: Find events near you](https://play.google.com/store/apps/details?id=com.meetup&hl=en_US)
+
+### Pros
 * Makes you choose categories you are interested in, and then makes you choose within a list of specific fields in the categories you’ve chosen
 * Personalise the attendances: Calls them “Philosophers” if it’s a philosophy event
 * Groups. You can join a group and go to its meetups.  
 
-## Cons
+### Cons
 * Some graphics might be lost in the background
 * Suggested groups don’t show in which category they belong to
 * “Must include profile photo” to create your profile
@@ -167,7 +183,76 @@ General Cons:
 | --- | --- | --- |
 | ![Screenshot_20191103-215832](https://user-images.githubusercontent.com/48293545/69063424-2475f780-0a25-11ea-8b3d-0cfbd5139ad3.png) | ![Screenshot_20191103-220111](https://user-images.githubusercontent.com/48293545/69063426-2475f780-0a25-11ea-9962-cc04746962af.png) | ![Screenshot_20191103-221539](https://user-images.githubusercontent.com/48293545/69063427-2475f780-0a25-11ea-9f14-ade060ce0bce.png) |
 
-# Web
 
-## &#x1F536; Eventbrite
+<a name="web"/>
 
+<h1 align="center"> Web </h1>
+
+<a name="eventbride"/>
+
+## &#x1F536; [Eventbrite](https://www.eventbrite.com/)
+
+* “Free” indication
+![Screenshot_36](https://user-images.githubusercontent.com/48293545/69065255-242b2b80-0a28-11ea-8cc9-ef495df15723.png) 
+* Useful Links the user can check
+![Screenshot_1](https://user-images.githubusercontent.com/48293545/69065256-24c3c200-0a28-11ea-9709-006df554b0cd.png)
+* Suggest transportation Methods
+![Screenshot_2](https://user-images.githubusercontent.com/48293545/69065257-24c3c200-0a28-11ea-9541-e3999e769db6.png) 
+
+<a name="awwwards"/>
+
+## &#x1F536; [Awwwards](https://www.awwwards.com/)
+
+* Rating different aspects of the event or venue
+![Screenshot_3](https://user-images.githubusercontent.com/48293545/69065264-28efdf80-0a28-11ea-9f14-e8d0d75653fc.png)
+
+<a name="wix"/>
+
+## &#x1F536; [Wix - Events](https://www.wix.com/website/templates/html/events)
+
+* Have interesting different special PNGs for popular events
+
+| ![Screenshot_4](https://user-images.githubusercontent.com/48293545/69065275-2bead000-0a28-11ea-8859-615aa23220eb.png) | ![Screenshot_5](https://user-images.githubusercontent.com/48293545/69065276-2c836680-0a28-11ea-81c6-123b25eeba75.png) | ![Screenshot_6](https://user-images.githubusercontent.com/48293545/69065278-2d1bfd00-0a28-11ea-8c78-0409b7b96274.png) |
+| --- | --- | --- |
+
+<a name="evvnt"/>
+
+## &#x1F536; [Evvnt](https://evvnt.com/)
+
+* Nice Step by Step event creation
+![Screenshot_7](https://user-images.githubusercontent.com/48293545/69065302-35743800-0a28-11ea-8fff-a27bb2ec8da4.png)
+* Door Time - Last Entry Time. +Multi-day Event
+![Screenshot_8](https://user-images.githubusercontent.com/48293545/69065304-35743800-0a28-11ea-983d-bb4066dc4277.png)
+* Hashtag
+![Screenshot_9](https://user-images.githubusercontent.com/48293545/69065305-360cce80-0a28-11ea-843d-f1da675ffa55.png)
+* Capacity and Ticket URL
+![Screenshot_10](https://user-images.githubusercontent.com/48293545/69065307-360cce80-0a28-11ea-9075-4824068762c8.png)
+* Add URLs related to the Event. Its URL is checked
+![Screenshot_11](https://user-images.githubusercontent.com/48293545/69065313-36a56500-0a28-11ea-8ae1-43cbf4c6540f.png)
+* Many types of URLs available
+![Screenshot_12](https://user-images.githubusercontent.com/48293545/69065315-36a56500-0a28-11ea-84a1-44e4b4dbf5d2.png)
+
+
+<a name="ade"/>
+
+## &#x1F536; [Amsterdam Dance Event](https://www.amsterdam-dance-event.nl/en/live/)
+* Search according to unspecified, but user-friendly, times of the day
+
+| ![Screenshot_13](https://user-images.githubusercontent.com/48293545/69065331-3d33dc80-0a28-11ea-826c-b80701f32619.png) | ![Screenshot_18](https://user-images.githubusercontent.com/48293545/69068177-00b6af80-0a2d-11ea-9e0d-c7b420b43e31.png) |
+| --- | --- |
+
+
+<a name="tec"/>
+
+## &#x1F536; [The Events Calendar](https://theeventscalendar.com/)
+* See all events in a calendar.
+![Screenshot_16](https://user-images.githubusercontent.com/48293545/69065341-3e650980-0a28-11ea-81dd-a10ecd57de07.png)
+
+
+<a name="googlemaps"/>
+
+## &#x1F536; [Google Maps](https://www.google.com/maps)
+
+### Pros
+* Travel with me
+![Screenshot_17](https://user-images.githubusercontent.com/48293545/69065342-3efda000-0a28-11ea-8be6-0f31e692c39f.png)
