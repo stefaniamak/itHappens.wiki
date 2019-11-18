@@ -1,6 +1,6 @@
-```
-This is a file containing research on similar applications with the one being build within this repository.
-```
+
+> This is a file containing research on similar applications with the one being build within this repository.
+
 
 ## Table of Contents  
   
