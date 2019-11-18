@@ -3,7 +3,7 @@
 
 * Programing
     * Scrum Master
-        * v
+        * [Κωνσταντίνα Καραμπίδου](https://github.com/KonstantinaK98)
     * Development Team
         * [Κωνσταντίνα Καραμπίδου](https://github.com/KonstantinaK98)
         * [Νικόλαος Κουμπατής](https://github.com/Lycaonas)
@@ -13,7 +13,7 @@
 
 * Database
     * Scrum Master
-        * v
+        * [Νικόλαος Κουμπατής](https://github.com/Lycaonas)
     * Development Team
         * [Κωνσταντίνα Καραμπίδου](https://github.com/KonstantinaK98)
         * [Νικόλαος Κουμπατής](https://github.com/Lycaonas)
@@ -22,7 +22,7 @@
 
 * UX/UI
     * Scrum Master
-        * v
+        * [Άννα Αρχιτεκτονίδου](https://github.com/Anna-ar)
     * Development Team
         * [Στεφανία Μακρυγιαννάκη](https://github.com/stefaniamak)
         * [Άννα Αρχιτεκτονίδου](https://github.com/Anna-ar)
@@ -31,7 +31,7 @@
 
 * Graphic Design
     * Scrum Master
-        * v
+        * [Βαλεντίνα Αρχιτεκτονίδου](https://github.com/Valentina-ar)
     * Development Team
         * [Άννα Αρχιτεκτονίδου](https://github.com/Anna-ar)
         * [Βαλεντίνα Αρχιτεκτονίδου](https://github.com/Valentina-ar)
