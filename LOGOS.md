@@ -3,11 +3,11 @@
 
 _**Here are some of the existing logos from other event apps:**_
  
-           Whova                      Socio                  EventMobi                Attendify   
-![whova](https://user-images.githubusercontent.com/57010352/69063668-964e4100-0a25-11ea-87a9-5bfbb01ed7ac.jpg)
+          Whova                  Socio              EventMobi          Attendify   
+![whova2](https://user-images.githubusercontent.com/57010352/69067185-55592b00-0a2b-11ea-9fa1-2c6f3957e0b8.jpg)
 ![socio](https://user-images.githubusercontent.com/57010352/69063674-98b09b00-0a25-11ea-85e5-579264b95790.jpg)
-![eventmobi](https://user-images.githubusercontent.com/57010352/69063696-9ea67c00-0a25-11ea-9855-10ba14bb8206.jpg)
-![attendify](https://user-images.githubusercontent.com/57010352/69063718-a49c5d00-0a25-11ea-9353-c2df2bd21555.jpg) 
+![eventmobi3](https://user-images.githubusercontent.com/57010352/69067196-59854880-0a2b-11ea-8277-e18bdbd88add.jpg)
+![attendify2](https://user-images.githubusercontent.com/57010352/69067214-61dd8380-0a2b-11ea-8d7d-42bd0d5c11e4.jpg)
            
          DoubleDutch                Eventory             Meeting Application
 
