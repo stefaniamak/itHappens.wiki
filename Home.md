@@ -4,6 +4,7 @@
 #### Table of Content
 
 * Team
+    * [Roles](https://github.com/stefaniamak/adopse-events/wiki/Roles)
     * [Meetings](https://github.com/stefaniamak/adopse-events/wiki/Meetings)
     * [Planner and Functional Requirments](https://github.com/stefaniamak/adopse-events/wiki/Planner)
 * Software
