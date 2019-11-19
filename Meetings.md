@@ -13,3 +13,13 @@
 ###### 5-11-2019
 * Session 4
     * [Notes](https://github.com/stefaniamak/adopse-events/tree/master/sessions/Session%204%20--%205-11-2019)
+
+
+###### 15-11-2019
+* Session 5
+    * [Notes](https://github.com/stefaniamak/adopse-events/tree/master/sessions/Session%204%20--%205-11-2019)
+
+
+###### 18-11-2019
+* Session 6
+    * [Notes](https://github.com/stefaniamak/adopse-events/tree/master/sessions/Session%204%20--%205-11-2019)
