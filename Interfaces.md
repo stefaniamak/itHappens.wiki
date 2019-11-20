@@ -14,4 +14,4 @@
 ![event-interface](https://user-images.githubusercontent.com/48293545/69131175-93e9f680-0aba-11ea-9535-d1546e1b829c.jpg)
 
 ## &#x1F536; Interactive example of the Main Page
-![main-interface] ( https://xd.adobe.com/view/a3f23bf3-a356-4b53-75c4-3f3031e95b13-d5c3/ )
+![main-interface](https://xd.adobe.com/view/a3f23bf3-a356-4b53-75c4-3f3031e95b13-d5c3/)
