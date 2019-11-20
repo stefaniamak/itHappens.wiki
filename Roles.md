@@ -27,8 +27,8 @@
         * [Στεφανία Μακρυγιαννάκη](https://github.com/stefaniamak)
         * [Άννα Αρχιτεκτονίδου](https://github.com/Anna-ar)
         * [Βαλεντίνα Αρχιτεκτονίδου](https://github.com/Valentina-ar)
-        * [Παναγιωτης Στόικος](https://github.com/Stoy-atd)
         * [Ανδρέας Ραπεσης](https://github.com/outergaze)
+        * [Παναγιωτης Στόικος](https://github.com/Stoy-atd)
 
 * Graphic Design
     * Scrum Master
