@@ -13,7 +13,7 @@
 
 * Database
     * Scrum Master
-        * [Νικόλαος Κουμπατής](https://github.com/Lycaonas)
+        * [Παναγιωτης Στόικος](https://github.com/Stoy-atd)
     * Development Team
         * [Κωνσταντίνα Καραμπίδου](https://github.com/KonstantinaK98)
         * [Νικόλαος Κουμπατής](https://github.com/Lycaonas)
