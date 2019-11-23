@@ -19,6 +19,7 @@
         * [Νικόλαος Κουμπατής](https://github.com/Lycaonas)
         * [Παναγιωτης Στόικος](https://github.com/Stoy-atd)
         * [Στεφανία Μακρυγιαννάκη](https://github.com/stefaniamak)
+        * [Ανδρέας Ραπεσης](https://github.com/outergaze)
 
 * UX/UI
     * Scrum Master
