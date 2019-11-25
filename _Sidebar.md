@@ -16,3 +16,4 @@
     * [Content Management](https://github.com/stefaniamak/adopse-events/wiki/Content-Management)
     * [Insert User location](https://github.com/stefaniamak/adopse-events/wiki/Insert-User-location)
 
+[Home](https://github.com/stefaniamak/adopse-events/wiki)
