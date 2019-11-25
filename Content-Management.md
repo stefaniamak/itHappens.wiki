@@ -1,47 +1,52 @@
-# Databases for projects
-Every app nowadays uses databases so that it can handle a large amount of data which contains user names, addresses, phone numbers, customer orders if the app needs it and many more examples.
-Our project will be using databases to save all user's information, the users will be able to login through google and facebook and that's exactly why we're going to need a database to save all these data.
+# MySQL & MS Access 
+Για την διαχείριση των δεδομένων θα χρησιμοποιηθεί MS Access ή MySQL. 
 
-![databaseschibi2](https://user-images.githubusercontent.com/57010343/69062611-dc0a0a00-0a23-11ea-9358-0e174b3f5d6d.png)
+## **MS Access**
 
 
-When it comes to organizing data, we often start by compiling everything into a single spreadsheet. But that approach isn't scalable. As more data floods the system, a single table will result in misleading information, duplicate data, and errors.
+![Untitled](https://user-images.githubusercontent.com/57010343/69573187-4e538f00-0fce-11ea-8f18-375c25edc464.png)
 
-In order to avoid errors we are going to use databases like the ones that will be mentioned below and we're going to pick the best based on our requirements.
+Η Microsoft Access είναι ένα Σχεσιακό Σύστημα Διαχείρισης Βάσεων Δεδομένων (RDBMS), το οποίο βοηθά να αποθηκεύουμε πληροφορίες για αναφορά και ανάλυση. Ξεπερνάει τους περιορισμούς στην προσπάθεια για διαχείριση μεγάλων ποσοτήτων δεδομένων στο Excel ή σε άλλα υπολογιστικά φύλλα. 
+Η Microsoft Access είναι το πιο διαδεδομένο desktop σύστημα βάσεων δεδομένων. Εάν η υποστήριξη βάσεων δεδομένων είναι σημαντική για κάποιον, τότε η Access μπορεί να είναι η καλύτερη επιλογή, δεδομένου ότι η Access έχει περισσότερους συμβούλους υποστήριξης και ανάπτυξης από οποιοδήποτε άλλο σύστημα βάσης δεδομένων για υπολογιστές. Είναι φτηνότερη στην χρήση και συντήρηση σε αντίθεση με την MySQL (ή Oracle).
 
-***
 
-## **Databases:**
-* MySQL: An open source, multi-threaded, and easy to use SQL database.
-* PostgreSQL: A powerful, open source object-based, relational-database that is highly customizable.
-* Redis: An open source, low maintenance, key/value store that is used for data caching in mobile applications.
-* MongoDB: A schemaless, JSON document database which is known for its flexibility and scalability.
-* Memcached: A distributed cache system which is multi-threaded, and used primarily for caching objects to speed up applications by alleviating database load.
-* MariaDB: A popular open source relational database which was created by the original developers of MySQL.
-* Cassandra: A free and open source, NoSQL database which is designed to handle a large amount of unstructured data at any scale.
-* SQLite: Embedded database, common usage is to provide local data storage capabilities on mobile phones.
-* InfluxDB: An open source, fast and time series database which is written in Go.
-* RethinkDB: An open source, and document-oriented database which stores data in JSON format and sync in real time with the application.
-* Riak DB: A distributed NoSQL database, which offers high availability, fault tolerance and data resiliency as its core feature.
-* CouchDB: A document-oriented NoSQL database which uses JSON to store data and javascript as its main query language.
-* Couchbase: A full Stack NoSQL database that supports offline sync, full CRUD, and query capabilities and runs locally on the device.
-* ArangoDB: An open source NoSQL database which is known for its multi-model, graph and geo algorithm features.
-
-![databasechibi](https://user-images.githubusercontent.com/57010343/69062740-0b207b80-0a24-11ea-9311-de225dada662.png)
 
 
 ***
-## ER Diagram
 
-Another helpful tool to understand databases better would be Entity Relationship Diagrams. It’s a visual way of looking at the database structure and it has an export/import tool that makes coding into diagrams and the opposite.
+## **MySQL:**
+![download](https://user-images.githubusercontent.com/57010343/69573114-2e23d000-0fce-11ea-8b65-e3b76e61e459.png)
 
-![Diagram](https://user-images.githubusercontent.com/57010343/69062364-803f8100-0a23-11ea-90d7-821eccac7ec7.png)
+5 λόγοι για τους οποίους κάποιος θα επέλεγε MySQL:
+* Ασφαλείς συναλλαγές χρημάτων (Secure Money Transactions) 
+* Εξέλιξη κατά ζήτηση  (On-Demand Scalability) 
+* Μεγάλη διαθεσιμότητα (High Availability) 
+* Τεράστια αξιοπιστία  (Rock Solid Reliability) 
+* Δυνατότητα γρήγορης εκκίνησης (Quick-Start Capability) 
+
+1. Η MySQL διασφαλίζει ότι οι χρηματοοικονομικές συναλλαγές έχουν ακεραιότητα δεδομένων, ώστε οι πελάτες να μπορούν να κάνουν online συναλλαγές χωρίς προβλήματα. 
+1. Η MySQL έρχεται με το πλεονέκτημα της ασύγκριτης ευελιξίας που διευκολύνει την αποτελεσματική διαχείριση των ενσωματωμένων εφαρμογών, ακόμα και στα γιγαντιαία κέντρα δεδομένων που συγκεντρώνουν τεράστια ποσά πληροφοριών κρίσιμης σημασίας. 
+1. Η σταθερή διαθεσιμότητα είναι το πιστό χαρακτηριστικό της MySQL. H MySQL έχει σχεδιαστεί για να επεξεργάζεται εκατομμύρια ερωτημάτων και χιλιάδες συναλλαγές, εξασφαλίζοντας ταυτόχρονα μοναδικές κρυφές μνήμες, ευρετήρια πλήρους κειμένου και σε βέλτιστη ταχύτητα. 
+1. Η προστασία ευαίσθητων επιχειρηματικών πληροφοριών είναι το κύριο μέλημα κάθε επιχείρησης. Η MySQL διασφαλίζει την ασφάλεια των δεδομένων. Η ισχυρή κρυπτογράφηση δεδομένων αποτρέπει την μη εξουσιοδοτημένη προβολή δεδομένων και υποστηρίζει SSH και SSL εξασφαλίζοντας ασφαλέστερες συνδέσεις. 
+1. Μπορείτε να μεταβείτε από τη λήψη λογισμικού σε πλήρη εγκατάσταση σε μόλις 15 λεπτά. Η MySQL είναι εξαιρετικά γρήγορη. Διαθέτει δυνατότητες αυτοδιαχείρισης όπως αυτόματη επανεκκίνηση, επέκταση χώρου και αυτόματες αλλαγές διαμόρφωσης για ευκολία διαχείρισης. 
 
 
+***
+## MySQL vs MS Access 
+
+* Το MS Access λειτουργεί μόνο σε Windows, ενώ η MySQL λειτουργεί σε όλες σχεδόν τις πλατφόρμες. 
+* MySQL είναι openSource έτσι δεν συνεπάγεται κόστος. 
+* Η απόδοση στην MySQL είναι πολύ καλύτερη από την MS Access. 
+* Η βάση δεδομένων MS Access είναι πιο κατάλληλη για desktop με έναν μικρό αριθμό χρηστών που έχουν πρόσβαση ταυτόχρονα. 
+* Η MySQL είναι η πιο γνωστή ή περισσότερο αγαπημένη στους επαγγελματίες. 
+
+***
 ***
 
 ### **Sources:**
-https://www.smartdraw.com/entity-relationship-diagram/
+https://dba.stackexchange.com/questions/62851/mysql-vs-microsoft-access 
 
-https://www.simform.com/mobile-app-developers-database-selection/
+https://blog.nhlearningsolutions.com/blog/key-benefits-of-the-microsoft-access-database 
+
+https://dataconomy.com/2017/04/5-reasons-challenges-mysql/
 
