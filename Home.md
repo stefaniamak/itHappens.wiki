@@ -8,7 +8,7 @@
 * Team
     * [Roles](https://github.com/stefaniamak/adopse-events/wiki/Roles)
     * [Meetings](https://github.com/stefaniamak/adopse-events/wiki/Meetings)
-    * [Planner and Functional Requirments](https://github.com/stefaniamak/adopse-events/wiki/Planner)
+    * [Planner, Functional Requirments and Work Packages](https://github.com/stefaniamak/adopse-events/wiki/Planner)
 * Software
     * [Interface](https://github.com/stefaniamak/adopse-events/wiki/Interfaces)
     * [Database](https://github.com/stefaniamak/adopse-events/wiki/Database)
