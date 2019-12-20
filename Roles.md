@@ -29,7 +29,6 @@
         * [Άννα Αρχιτεκτονίδου](https://github.com/Anna-ar)
         * [Βαλεντίνα Αρχιτεκτονίδου](https://github.com/Valentina-ar)
         * [Ανδρέας Ραπεσης](https://github.com/outergaze)
-        * [Παναγιωτης Στόικος](https://github.com/Stoy-atd)
 
 * Graphic Design
     * Scrum Master
