@@ -1,6 +1,6 @@
 [Current Interactive Prototype](https://xd.adobe.com/view/053e275c-5553-4e5a-7e3d-7444652866c9-730f/)
 
-## Properties
+# General Properties
 * Main Color: **BackColor > Web > Dark Orange**
 * Light Background Color: **BackColor > System > Control**
 * Dark Background Color: **RGB 64, 64, 64**
