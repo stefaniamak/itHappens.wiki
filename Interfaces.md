@@ -1,5 +1,17 @@
 [Current Interactive Prototype](https://xd.adobe.com/view/053e275c-5553-4e5a-7e3d-7444652866c9-730f/)
 
+## Properties
+* Main Color: BackColor > Web > Dark Orange
+* Background Color: BackColor > System > Control
+* Big Title Size: 18
+* Medium Title Size: 11
+* Small letters Size: 8.25
+* Font Color: BackColor > Web > Dark Orange
+* Secondary Font Color 1: BackColor > Web > Lime
+* Secondary Font Color 2: BackColor > Web > Yellow
+
+# Prototypes
+
 ## &#x1F536; Main Page
 ![main-interface](https://user-images.githubusercontent.com/48293545/69131176-94828d00-0aba-11ea-86bd-c66b2c1a592d.jpg)
 
@@ -18,3 +30,5 @@
 ## &#x1F536; Interactive example of the Main Page
 
 [Go to Adobe XD URL](https://xd.adobe.com/view/a3f23bf3-a356-4b53-75c4-3f3031e95b13-d5c3/)
+
+
