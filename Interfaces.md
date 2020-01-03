@@ -1,14 +1,15 @@
 [Current Interactive Prototype](https://xd.adobe.com/view/053e275c-5553-4e5a-7e3d-7444652866c9-730f/)
 
 ## Properties
-* Main Color: BackColor > Web > Dark Orange
-* Background Color: BackColor > System > Control
-* Big Title Size: 18
-* Medium Title Size: 11
-* Small letters Size: 8.25
-* Font Color: BackColor > Web > Dark Orange
-* Secondary Font Color 1: BackColor > Web > Lime
-* Secondary Font Color 2: BackColor > Web > Yellow
+* Main Color: **BackColor > Web > Dark Orange**
+* Light Background Color: **BackColor > System > Control**
+* Dark Background Color: **RGB 64, 64, 64**
+* Big Title Size: **18**
+* Medium Title Size: **11**
+* Small letters Size: **8.25**
+* Font Color: **BackColor > Web > Dark Orange**
+* Secondary Font Color 1: **BackColor > Web > Lime**
+* Secondary Font Color 2: **BackColor > Web > Yellow**
 
 # Prototypes
 
