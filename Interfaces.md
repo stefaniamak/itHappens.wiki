@@ -4,6 +4,7 @@
 * Main Color: **BackColor > Web > Dark Orange**
 * Light Background Color: **BackColor > System > Control**
 * Dark Background Color: **RGB 64, 64, 64**
+* Font: **Copperplate Gothic**
 * Big Title Size: **18**
 * Medium Title Size: **11**
 * Small letters Size: **8.25**
