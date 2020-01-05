@@ -3,14 +3,16 @@
 # General Properties
 * Main Color: **BackColor > Web > Dark Orange**
 * Light Background Color: **BackColor > System > Control**
-* Dark Background Color: **RGB 64, 64, 64**
-* Font: **Century Gothic**
-* Big Title Size: **18**
-* Medium Title Size: **11**
-* Small letters Size: **8.25**
+* Medium Dark Background Color: **RGB 64, 64, 64**
+* Dark Background Color: **RGB 40, 40, 40**
 * Font Color: **BackColor > Web > Dark Orange**
 * Secondary Font Color 1: **BackColor > Web > Lime**
 * Secondary Font Color 2: **BackColor > Web > Yellow**
+* Font: **Century Gothic**
+* Big Title Size: **18**
+* Medium Title Size: **11**
+* Small Letters Size: **8.25**
+
 
 # Prototypes
 
