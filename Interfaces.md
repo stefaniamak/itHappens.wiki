@@ -10,7 +10,7 @@
 * Big Title Size: **18**
 * Medium Title Size: **11**
 * Small Letters Size: **8.25**
-
+* [Category Colors](https://docs.google.com/spreadsheets/d/1NJNji6W2R7BhGwUE4Mh0O1PGfcpMTGnYWpLpkgNo_0U/edit?usp=sharing)
 
 # Prototypes
 
