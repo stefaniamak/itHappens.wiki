@@ -1,5 +1,3 @@
-[Current Interactive Prototype](https://xd.adobe.com/view/053e275c-5553-4e5a-7e3d-7444652866c9-730f/)
-
 # General Properties
 * Main Color: **BackColor > Web > Dark Orange**
 * Light Background Color: **BackColor > System > Control**
@@ -16,6 +14,10 @@
 
 # Prototypes
 
+## &#x1F536; Interactive example of the Main Page
+* [Current Interactive Prototype](https://xd.adobe.com/view/053e275c-5553-4e5a-7e3d-7444652866c9-730f/)
+* [Go to Adobe XD URL](https://xd.adobe.com/view/a3f23bf3-a356-4b53-75c4-3f3031e95b13-d5c3/)
+
 ## &#x1F536; Main Page
 ![main-interface](https://user-images.githubusercontent.com/48293545/69131176-94828d00-0aba-11ea-86bd-c66b2c1a592d.jpg)
 
@@ -30,9 +32,5 @@
 
 ## &#x1F536; Event Profile
 ![event-interface](https://user-images.githubusercontent.com/48293545/69131175-93e9f680-0aba-11ea-9535-d1546e1b829c.jpg)
-
-## &#x1F536; Interactive example of the Main Page
-
-[Go to Adobe XD URL](https://xd.adobe.com/view/a3f23bf3-a356-4b53-75c4-3f3031e95b13-d5c3/)
 
 
