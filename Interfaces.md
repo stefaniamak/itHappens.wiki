@@ -12,6 +12,9 @@
 * Small Letters Size: **8.25**
 * [Category Colors](https://docs.google.com/spreadsheets/d/1NJNji6W2R7BhGwUE4Mh0O1PGfcpMTGnYWpLpkgNo_0U/edit?usp=sharing)
 
+# Graphics
+[Folder containing graphics for the application.](https://github.com/stefaniamak/adopse-events/tree/master/graphics)
+
 # Prototypes
 
 ## &#x1F536; Interactive example of the Main Page
