@@ -82,4 +82,4 @@ Answer:
 
 ### Καταφέρατε να τα ολοκληρώσετε;	
          Tester 1        Tester 2        Tester 3        Tester 4        Tester 5
-The result of the testing.
+Answer:
