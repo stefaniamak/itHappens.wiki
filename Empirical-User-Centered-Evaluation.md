@@ -58,7 +58,7 @@ Tester 4:
 Tester 5:
 
 
-### Ήταν εύκολο να βρεθεί το Task 6;
+### Αντιμετωπίσατε κάποια δυσκολία στην εύρεση κάποιων task; | Αντιμετωπίσατε δυσκολίες σε κάποια task;
          Tester 1        Tester 2        Tester 3        Tester 4        Tester 5
 Answer:
 
