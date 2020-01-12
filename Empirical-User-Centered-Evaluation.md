@@ -58,11 +58,7 @@ Tester 4:
 Tester 5:
 
 
-### Αντιμετωπίσατε κάποια δυσκολία στην εύρεση κάποιων task; | Αντιμετωπίσατε δυσκολίες σε κάποια task;
-         Tester 1        Tester 2        Tester 3        Tester 4        Tester 5
-Answer:
-
-### Ήταν εύκολο να βρεθεί το Task 6;
+### Αντιμετωπίσατε δυσκολίες σε κάποια task;
          Tester 1        Tester 2        Tester 3        Tester 4        Tester 5
 Answer:
 
@@ -84,5 +80,6 @@ Answer:
 13.
 14.
 
-Καταφέρατε να το ολοκληρώσετε;	
+### Καταφέρατε να τα ολοκληρώσετε;	
+         Tester 1        Tester 2        Tester 3        Tester 4        Tester 5
 The result of the testing.
