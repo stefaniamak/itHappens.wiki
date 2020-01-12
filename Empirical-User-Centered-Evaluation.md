@@ -1,4 +1,3 @@
-This will host details and results from WP8
 
 ## Test subjects (First task of WP8)
 
