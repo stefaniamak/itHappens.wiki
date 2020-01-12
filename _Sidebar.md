@@ -7,6 +7,7 @@
 * Software
     * [Interface](https://github.com/stefaniamak/adopse-events/wiki/Interfaces)
     * [Database](https://github.com/stefaniamak/adopse-events/wiki/Database)
+    * [Empirical User Centered Evaluation](https://github.com/stefaniamak/adopse-events/wiki/Empirical-User-Centered-Evaluation)
 * Research
     * [Similar Applications](https://github.com/stefaniamak/adopse-events/wiki/Similar-Applications)
     * [LOGOS](https://github.com/stefaniamak/adopse-events/wiki/LOGOS)
