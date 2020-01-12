@@ -13,14 +13,6 @@
     * Age:
     * Sex:
     * Previous experience with similar apps: (Yes/no)
-* Tester 4
-    * Age:
-    * Sex:
-    * Previous experience with similar apps: (Yes/no)
-* Tester 5
-    * Age:
-    * Sex:
-    * Previous experience with similar apps: (Yes/no)
 
 ## Tasks and Questions for the Testers (Second task of WP8)
 
@@ -52,18 +44,13 @@ Tester 2:
 
 Tester 3:
 
-Tester 4:
-
-Tester 5:
-
-
 ### Αντιμετωπίσατε δυσκολίες σε κάποια task;
-         Tester 1        Tester 2        Tester 3        Tester 4        Tester 5
+         Tester 1        Tester 2        Tester 3      
 Answer:
 
 
 ### Πόση ώρα χρειάστηκε για την κάθε διαδικασία;	
-         Tester 1        Tester 2        Tester 3        Tester 4        Tester 5
+         Tester 1        Tester 2        Tester 3     
 1.
 2.
 3.
@@ -80,5 +67,5 @@ Answer:
 14.
 
 ### Καταφέρατε να τα ολοκληρώσετε;	
-         Tester 1        Tester 2        Tester 3        Tester 4        Tester 5
+         Tester 1        Tester 2        Tester 3     
 Answer:
