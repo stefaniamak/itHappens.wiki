@@ -1,5 +1,5 @@
 * **WP1:** <u>Database Management, Data Manipulation & Processing</u>
-    * Accountable: [Νικόλαος Κουμπατής](https://github.com/Lycaonas)
+    * Accountable: Ανδρέας Ραπεσης](https://github.com/outergaze)
 
 * **WP2:** <u>User Interfaces Development</u>
     * Accountable: [Στεφανία Μακρυγιαννάκη](https://github.com/stefaniamak)
