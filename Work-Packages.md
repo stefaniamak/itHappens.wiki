@@ -1,5 +1,5 @@
 * **WP1:** <u>Database Management, Data Manipulation & Processing</u>
-    * Accountable: [Παναγιωτης Στόικος](https://github.com/Stoy-atd)
+    * Accountable: [Νικόλαος Κουμπατής](https://github.com/Lycaonas)
 
 * **WP2:** <u>User Interfaces Development</u>
     * Accountable: [Στεφανία Μακρυγιαννάκη](https://github.com/stefaniamak)
@@ -24,3 +24,6 @@
 
 * **WP9:** <u>Presentation</u>
     * Accountable: [Στεφανία Μακρυγιαννάκη](https://github.com/stefaniamak)
+
+* **WP8:** <u>Graphic Design</u>
+    * Accountable: [Άννα Αρχιτεκτονίδου](https://github.com/Anna-ar)
