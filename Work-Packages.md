@@ -25,5 +25,5 @@
 * **WP9:** <u>Presentation</u>
     * Accountable: [Στεφανία Μακρυγιαννάκη](https://github.com/stefaniamak)
 
-* **WP8:** <u>Graphic Design</u>
+* **WP10:** <u>Graphic Design</u>
     * Accountable: [Άννα Αρχιτεκτονίδου](https://github.com/Anna-ar)
