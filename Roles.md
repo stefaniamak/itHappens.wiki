@@ -23,7 +23,7 @@
 
 * UX/UI
     * Scrum Master
-        * [Άννα Αρχιτεκτονίδου](https://github.com/Anna-ar)
+        * [Στεφανία Μακρυγιαννάκη](https://github.com/stefaniamak)
     * Development Team
         * [Στεφανία Μακρυγιαννάκη](https://github.com/stefaniamak)
         * [Άννα Αρχιτεκτονίδου](https://github.com/Anna-ar)
@@ -37,3 +37,9 @@
         * [Άννα Αρχιτεκτονίδου](https://github.com/Anna-ar)
         * [Βαλεντίνα Αρχιτεκτονίδου](https://github.com/Valentina-ar)
         * [Νικόλαος Κουμπατής](https://github.com/Lycaonas)
+
+* Empirical User-Centered Evaluation
+    * Scrum Master
+        * [Άννα Αρχιτεκτονίδου](https://github.com/Anna-ar)
+    * Development Team
+        * [Βαλεντίνα Αρχιτεκτονίδου](https://github.com/Valentina-ar)
